@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "729807342562",
+    "project_id": "post-8-2623a",
+    "storage_bucket": "post-8-2623a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729807342562:android:6c51cc03bad2ca9a5bc7bb",
+        "android_client_info": {
+          "package_name": "com.Huga.post8_139"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD65Wv_kmENUMHbk6jMEpmZbN47oBXt1rI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
